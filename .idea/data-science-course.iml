@@ -6,7 +6,7 @@
       <excludeFolder url="file://$MODULE_DIR$/data-proc-visual/.ipynb_checkpoints" />
       <excludeFolder url="file://$MODULE_DIR$/statistics/.ipynb_checkpoints" />
     </content>
-    <orderEntry type="inheritedJdk" />
+    <orderEntry type="jdk" jdkName="C:\Program Files\Python311\python.exe" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
   </component>
 </module>
